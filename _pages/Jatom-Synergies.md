@@ -7,10 +7,10 @@ permalink: /Jatom-Synergies/
 ## Bring Your Creative Dreams to Life
 
 
-Jatom synergies mission is to help creative people meet their goals. We accomplish this by getting to know you and your work, then help to connect you with a curated selection of resources set you up for success.
+Jatom synergies mission is to help creative people meet their goals. We accomplish this by getting to know you and your work, then help to connect you with a curated selection of resources to set you up for success.
 
 
-By helping individuals or businesses leverage the amazing and often times free technology available today, We can increase your effectiveness. Allowing you to achieve more than ever before.
+By helping to leverage the amazing and often times free technology available today, We can increase your effectiveness. Allowing you to achieve more than ever before.
 
 
 We also will do a detailed analysis of workflow so each step from start to finish is crystal clear.
